@@ -1,6 +1,6 @@
 # Final
 
-### Video Link: https://youtu.be/ZyKW9yieBsY
+# Video Link: https://youtu.be/ZyKW9yieBsY
 
 ## Team Members
 
@@ -12,19 +12,19 @@ I completed all of the work for this project.
 
 ## Game Modifications
 
-# Shield System: 
+### Shield System: 
 Added shields that can drop from defeated enemies and spawn randomly around the map.
 
-# Enemy AI: 
+### Enemy AI: 
 Modified enemies so they follow and chase the player.
 
-# Mana System: 
+### Mana System: 
 Added mana regeneration over time.
 
-# Fireball Restrictions: 
+### Fireball Restrictions: 
 Made it so the player cannot shoot fireballs when they run out of mana.
 
-# Shield Durability: 
+### Shield Durability: 
 Added a durability system that allows shields to take damage and eventually break.
 
 ## Biggest Challenge
