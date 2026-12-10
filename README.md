@@ -2,6 +2,10 @@
 
 # Video Link: https://youtu.be/ZyKW9yieBsY
 
+# Post Addition (after video was made)
+
+After some feedback from class, I added a sprite the the enemies, so now they are red ghost goblin things.
+
 ## Team Members
 
 Me (Individual Project)
